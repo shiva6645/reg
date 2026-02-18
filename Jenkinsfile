@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     stages {
-        stage('registration') {
+        stage('build html site') {
             steps {
-                echo 'publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, icon: '', keepAll: false, reportDir: '', reportFiles: 'registration.html', reportName: 'registrationform.html', reportTitles: '', useWrapperFileDirectly: true])'
+                publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, icon: '', keepAll: false, reportDir: '', reportFiles: 'registrationform.html', reportName: 'HTML Report', reportTitles: '', useWrapperFileDirectly: true])
             }
         }
     }
